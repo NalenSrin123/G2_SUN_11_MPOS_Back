@@ -84,7 +84,9 @@ class AuthController extends Controller
         $validator = Validator::make($request->all(), [
             'email' => 'required|email',
             'password' => 'required|string',
+            asdf
         ]);
+        sdcfv
 
         if ($validator->fails()) {
             return response()->json([
@@ -138,6 +140,7 @@ class AuthController extends Controller
                 'role' => $user->role,
             ],
         ]);
+        asdfgh;
     }
 
     public function logout(Request $request)
